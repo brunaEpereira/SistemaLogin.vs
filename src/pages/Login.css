@@ -1,0 +1,54 @@
+.container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #4f46e5,
+        #7c3aed
+    );
+}
+
+.card{
+    width:320px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card h1{
+    text-align:center;
+}
+
+.card p{
+    text-align:center;
+    color:gray;
+}
+
+.card input{
+    padding:12px;
+    border-radius:10px;
+    border:none;
+    background:#f1f5f9;
+}
+
+.card button{
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#4f46e5;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.card a{
+    text-align:center;
+    text-decoration:none;
+    color:#4f46e5;
+}
